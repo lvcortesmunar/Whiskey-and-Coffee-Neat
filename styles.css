@@ -1,546 +1,358 @@
-/*==============================================================================
-  1. RESET BÁSICO
-==============================================================================*/
+/* =========================
+   VARIABLES
+========================= */
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+:root {
+  --color-bg: #0e0c0a;
+  --color-surface: #171311;
+  --color-primary: #dd9f3b;
+  --color-text: #f2efe9;
+  --color-muted: #b8b2a7;
 
-  margin: 0;
-  padding: 0;
+  --font-title: "Libre Bodoni", serif;
+  --font-body: "Inter", sans-serif;
+
+  --radius: 14px;
 }
 
-html {
-  font-size: 16px;
+/* =========================
+   RESET BÁSICO
+========================= */
 
-  scroll-behavior: smooth;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  min-height: 100vh;
-
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.5;
-
-  color: #F2E5CC;
-  background-color: #14110D;
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
 }
 
-img {
-  display: block;
-
-  width: 100%;
-  max-width: 100%;
-
-  object-fit: cover;
-}
-
-a {
-  display: inline-block;
-
-  color: inherit;
-  text-decoration: none;
-}
-
-ul,
-ol {
-  list-style: none;
-}
-
-button,
-input,
-select,
-textarea {
-  font: inherit;
-}
-
-
-/*==============================================================================
-  2. DESIGN TOKENS
-==============================================================================*/
-
-:root {
-
-  /* COLORS */
-  --bg: #14110D;
-  --surface: #221F1C;
-  --surface-light: #2E2A25;
-
-  --primary: #CC8E33;
-  --primary-hover: #E0A247;
-
-  --text: #F2E5CC;
-  --muted: #A69678;
-  --paragraph: #B5BFB5;
-
-  --border: #4D463D;
-
-  /* TYPOGRAPHY */
-  --font-title: "Libre Bodoni", serif;
-
-  --h1: 5rem;
-  --h2: 3rem;
-  --h3: 2rem;
-  --body: 1.125rem;
-
-  /* SPACING */
-  --space-xs: 0.5rem;
-  --space-sm: 1rem;
-  --space-md: 2rem;
-  --space-lg: 4rem;
-  --space-xl: 6rem;
-
-  /* RADIUS */
-  --radius-sm: 0.5rem;
-  --radius-md: 1rem;
-
-  /* CONTAINER */
-  --container: 1200px;
-}
-
-
-/*==============================================================================
-  3. CONTENIDO / TIPOGRAFÍA
-==============================================================================*/
-
-h1,
-h2,
-h3 {
-  font-family: var(--font-title);
-
-  color: var(--text);
-}
-
-h1 {
-  font-size: var(--h1);
-  line-height: 1.1;
-}
-
-h2 {
-  font-size: var(--h2);
-  line-height: 1.2;
-}
-
-h3 {
-  font-size: var(--h3);
-  line-height: 1.3;
-}
-
-p,
-li,
-label,
-input,
-textarea,
-select,
-button {
-  font-size: var(--body);
-
-  color: var(--paragraph);
-}
-
-.sectionTag {
-  margin-bottom: var(--space-xs);
-
-  color: var(--primary);
-
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-
-/*==============================================================================
-  4. LAYOUT GLOBAL
-==============================================================================*/
-
-.section {
-  width: 100%;
-  max-width: var(--container);
-
-  margin-inline: auto;
-  padding: var(--space-xl) var(--space-md);
-}
-
-.sectionHeader {
-  margin-bottom: var(--space-lg);
-
-  text-align: center;
-}
-
-
-/*==============================================================================
-  5. BOX MODEL
-==============================================================================*/
-
-.cardContent {
-  padding: var(--space-md);
-}
-
-.productCard,
-.aprendeCard,
-.experienceCard,
-.reservationForm {
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-
-  overflow: hidden;
-}
-
-
-/*==============================================================================
-  6. LAYOUT INTERNO
-==============================================================================*/
-
-/* HEADER */
+/* =========================
+   HEADER
+========================= */
 
 .header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(14, 12, 10, 0.85);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(200, 164, 107, 0.15);
+}
+
+.header__container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 18px 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-
-  width: 100%;
-  max-width: var(--container);
-
-  margin-inline: auto;
-  padding: var(--space-md);
 }
 
-.nav-list {
+.header__logo {
+  font-family: var(--font-title);
+  font-size: 1.3rem;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.header__logo-accent {
+  color: var(--color-primary);
+}
+
+.header__list {
   display: flex;
-  gap: var(--space-md);
+  gap: 20px;
+  list-style: none;
 }
 
+.header__link {
+  text-decoration: none;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
 
-/* HERO */
+.header__link:hover {
+  color: var(--color-primary);
+}
+
+/* =========================
+   HERO
+========================= */
 
 .hero {
+  height: 100vh;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
-  gap: var(--space-md);
-
-  min-height: 90vh;
-
-  padding: var(--space-lg);
-
+  justify-content: center;
   text-align: center;
+  padding: 0 20px;
+  position: relative;
+ background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.3),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url(Assets/Hero.png);
+
+    background-size: cover;
+    background-position: center;
+
 }
 
-.heroButtons {
+
+
+.hero__content {
+  position: relative;
+  max-width: 700px;
+}
+
+.hero__eyebrow {
+  color: var(--color-primary);
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+.hero__title {
+  font-family: var(--font-title);
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero__title-accent {
+  color: var(--color-primary);
+}
+
+.hero__description {
+  color: var(--color-muted);
+  margin-bottom: 25px;
+}
+
+.hero__actions {
   display: flex;
-  gap: var(--space-sm);
-
-  margin-top: var(--space-sm);
+  gap: 15px;
+  justify-content: center;
 }
 
+/* =========================
+   BOTONES
+========================= */
 
-/* APRENDE */
+.button {
+  padding: 12px 22px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  display: inline-block;
+}
 
-.aprendeGrid {
+.button--primary {
+  background: var(--color-primary);
+  color: #111;
+}
+
+.button--primary:hover {
+  background: #e0bd7b;
+}
+
+.button--ghost {
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.button--ghost:hover {
+  background: var(--color-primary);
+  color: #111;
+}
+
+.button--full {
+  width: 100%;
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+.section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section__eyebrow {
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+}
+
+.section__title {
+  font-family: var(--font-title);
+  font-size: 2.2rem;
+  margin-top: 10px;
+}
+
+.section__description {
+  color: var(--color-muted);
+  margin-top: 10px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.section__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: var(--space-md);
+  gap: 25px;
 }
 
-
-/* VIVE */
-
-.experienceGrid {
-  display: grid;
+.section__grid--three {
   grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-md);
 }
 
+/* =========================
+   CARDS
+========================= */
 
-/* COMPRA */
-
-.productGrid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--space-md);
-
-  margin-block: var(--space-lg);
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: 0.3s;
+  border: 1px solid rgba(200, 164, 107, 0.08);
 }
 
-
-/* FORM */
-
-.reservationForm {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-
-  max-width: 700px;
-
-  margin-inline: auto;
-  padding: var(--space-lg);
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(200, 164, 107, 0.25);
 }
 
+.card__image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
 
-/* FOOTER */
+.card__body {
+  padding: 20px;
+}
+
+.card__category {
+  color: var(--color-primary);
+  font-size: 0.8rem;
+  margin-bottom: 5px;
+}
+
+.card__title {
+  font-family: var(--font-title);
+  margin-bottom: 10px;
+}
+
+.card__text {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.form {
+  max-width: 600px;
+  margin: auto;
+  background: var(--color-surface);
+  padding: 30px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(200, 164, 107, 0.1);
+}
+
+.form__group {
+  margin-bottom: 15px;
+}
+
+.form__label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--color-muted);
+}
+
+.form__input {
+  width: 100%;
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #0f0d0b;
+  color: var(--color-text);
+}
+
+/* =========================
+   FOOTER
+========================= */
 
 .footer {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--space-md);
+  background: #0b0908;
+  padding: 60px 20px;
+  border-top: 1px solid rgba(200, 164, 107, 0.1);
+}
 
-  padding: var(--space-xl) var(--space-md);
-
+.footer__container {
+  max-width: 1100px;
+  margin: auto;
   text-align: center;
 }
 
-.footerNav {
-  display: flex;
-  gap: var(--space-md);
+.footer__title {
+  font-family: var(--font-title);
+  margin-bottom: 10px;
+}
+
+.footer__description {
+  color: var(--color-muted);
+  margin-bottom: 20px;
 }
 
 
-/*==============================================================================
-  7. APARIENCIA
-==============================================================================*/
 
-/* HEADER */
-
-.logo {
-  color: var(--primary);
-
-  font-size: 1.5rem;
-  font-weight: bold;
+.footer__contact {
+  color: var(--color-muted);
+  margin-bottom: 20px;
 }
 
-.logoNeat {
-  color: var(--text);
+.footer__copyright {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.85rem;
 }
 
-.nav-list a {
-  color: var(--muted);
-}
-
-
-/* HERO */
-
-.hero {
-  background-image:
-    linear-gradient(
-      rgba(0, 0, 0, 0.55),
-      rgba(0, 0, 0, 0.55)
-    ),
-    url("Assets/Hero.png");
-
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-.heroTitle {
-  color: #EDBE5E;
-}
-
-.slogan {
-  color: var(--primary);
-
-  font-size: 1.5rem;
-  letter-spacing: 0.1em;
-}
-
-
-/* CARDS */
-
-.aprendeCard,
-.experienceCard,
-.productCard,
-.reservationForm {
-  background-color: var(--surface);
-}
-
-.aprendeCard h3,
-.experienceCard h3,
-.productCard h3 {
-  margin-bottom: var(--space-sm);
-
-  color: var(--primary);
-}
-
-.cardList {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-xs);
-
-  margin-top: var(--space-sm);
-}
-
-
-/* SHOP */
-
-.shopBanner {
-  border-radius: var(--radius-md);
-}
-
-
-/* FORM */
-
-input,
-select,
-textarea {
-  width: 100%;
-
-  margin-top: var(--space-xs);
-  padding: var(--space-sm);
-
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-
-  background-color: var(--surface-light);
-}
-
-
-/*==============================================================================
-  8. CONTENIDO / MULTIMEDIA
-==============================================================================*/
-
-.aprendeCard img,
-.experienceCard img {
-  height: 280px;
-}
-
-.shopBanner {
-  max-height: 450px;
-}
-
-
-/*==============================================================================
-  9. INTERACCIÓN / COMPORTAMIENTO VISUAL
-==============================================================================*/
-
-.btnPrimary,
-.btnSecondary,
-button,
-.nav-list a,
-.experienceCard {
-  transition:
-    background-color 0.3s ease,
-    color 0.3s ease,
-    transform 0.3s ease;
-}
-
-
-/* BOTONES */
-
-.btnPrimary,
-button {
-  padding: 0.9rem 1.5rem;
-
-  border: 1px solid var(--primary);
-  border-radius: var(--radius-sm);
-
-  background-color: var(--primary);
-
-  color: var(--bg);
-
-  cursor: pointer;
-}
-
-.btnPrimary:hover,
-button:hover {
-  background-color: var(--primary-hover);
-
-  transform: translateY(-2px);
-}
-
-.btnSecondary {
-  padding: 0.9rem 1.5rem;
-
-  border: 1px solid var(--primary);
-  border-radius: var(--radius-sm);
-
-  background-color: rgba(0, 0, 0, 0.35);
-
-  color: var(--primary);
-}
-
-.btnSecondary:hover {
-  background-color: rgba(255, 255, 255, 0.08);
-
-  transform: translateY(-2px);
-}
-
-
-/* LINKS */
-
-.nav-list a:hover,
-.footerNav a:hover {
-  color: var(--primary);
-}
-
-
-/* CARDS */
-
-.experienceCard:hover,
-.aprendeCard:hover,
-.productCard:hover {
-  transform: translateY(-6px);
-
-  border-color: var(--primary);
-}
-
-
-/* INPUTS */
-
-input:focus,
-select:focus,
-textarea:focus {
-  outline: none;
-
-  border-color: var(--primary);
-}
-
-
-/*==============================================================================
-  10. RESPONSIVE
-==============================================================================*/
-
-@media (max-width: 992px) {
-
-  .aprendeGrid,
-  .experienceGrid,
-  .productGrid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .heroTitle {
-    font-size: 4rem;
-  }
-}
-
-@media (max-width: 768px) {
-
-  .header {
-    flex-direction: column;
-    gap: var(--space-md);
-  }
-
-  .nav-list {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  .aprendeGrid,
-  .experienceGrid,
-  .productGrid {
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .section__grid,
+  .section__grid--three {
     grid-template-columns: 1fr;
   }
 
-  .heroButtons {
-    flex-direction: column;
+  .hero__title {
+    font-size: 2.2rem;
   }
 
-  .heroTitle {
-    font-size: 3rem;
-  }
-
-  h2 {
-    font-size: 2.5rem;
+  .header__list {
+    gap: 12px;
   }
 }

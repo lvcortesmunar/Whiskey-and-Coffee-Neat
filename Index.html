@@ -2,510 +2,407 @@
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Whisky & Coffee Neat</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@400;500;700&display=swap"
-    rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="styles.css">
+    <title>
+        Whisky & Coffee Neat
+    </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@400;500;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="ResetStyles.css">
+    <link rel="stylesheet" href="styles.css">
+
 </head>
 
 <body>
 
-  <!-- ================================= HEADER -->
+    <!-- ========================= HEADER -->
 
-  <header class="header">
+    <header class="header">
 
-    <p class="logo">
-      Whisky & Coffee
-      <span class="logoNeat">Neat</span>
-    </p>
+        <div class="header__container">
 
-    <nav aria-label="Navegación principal">
+            <a href="#" class="header__logo">
 
-      <ul class="nav-list">
+                Whisky & Coffee
 
-        <li>
-          <a href="#aprende">Aprende</a>
-        </li>
+                <span class="header__logo-accent">
+                    Neat
+                </span>
 
-        <li>
-          <a href="#vive">Experiencias</a>
-        </li>
+            </a>
 
-        <li>
-          <a href="#compra">Tienda</a>
-        </li>
+            <nav class="header__nav">
 
-        <li>
-          <a href="#reserva">Reserva</a>
-        </li>
+                <ul class="header__list">
 
-      </ul>
+                    <li class="header__item">
+                        <a href="#aprende" class="header__link">
+                            Aprende
+                        </a>
+                    </li>
 
-    </nav>
+                    <li class="header__item">
+                        <a href="#vive" class="header__link">
+                            Experiencias
+                        </a>
+                    </li>
 
-  </header>
+                    <li class="header__item">
+                        <a href="#compra" class="header__link">
+                            Tienda
+                        </a>
+                    </li>
 
-  <main>
+                    <li class="header__item">
+                        <a href="#reserva" class="header__link">
+                            Reserva
+                        </a>
+                    </li>
 
-    <!-- ================================= HERO -->
+                </ul>
 
-    <section class="hero">
+            </nav>
 
-      <p class="slogan">
-        Aprende · Vive · Compra
-      </p>
+        </div>
 
-      <h1 class="heroTitle">
-        Whisky & Coffee Neat
-      </h1>
+    </header>
 
-      <p class="heroDescription">
-        Es una plataforma donde el café y el whisky se encuentran.
-        Descubre, aprende y disfruta sin complicaciones.
-      </p>
+    <main>
 
-      <ul class="heroButtons">
+        <!-- ========================= HERO -->
 
-        <li>
-          <a href="#aprende" class="btnPrimary">
-            Explora
-          </a>
-        </li>
+        <section class="hero">
 
-        <li>
-          <a href="#vive" class="btnSecondary">
-            Vivir la experiencia
-          </a>
-        </li>
 
-      </ul>
 
-    </section>
+            <div class="hero__content">
 
-    <!-- ================================= APRENDE -->
+                <p class="hero__eyebrow">
+                    Aprende · Vive · Compra
+                </p>
 
-    <section id="aprende" class="section">
+                <h1 class="hero__title">
 
-      <header class="sectionHeader">
+                    Whisky & Coffee
 
-        <p class="sectionTag">
-          Conocimiento
-        </p>
+                    <span class="hero__title-accent">
+                        Neat
+                    </span>
 
-        <h2>
-          Aprende
-        </h2>
+                </h1>
 
-        <p>
-          Contenido básico y avanzado sobre café y whisky.
-        </p>
+                <p class="hero__description">
+                    Una experiencia donde el café de especialidad
+                    y el whisky premium se encuentran.
+                </p>
 
-      </header>
+                <div class="hero__actions">
 
-      <div class="aprendeGrid">
+                    <a href="#aprende" class="button button--primary">
 
-        <article class="aprendeCard">
+                        Explorar
 
-          <img
-            src="Assets/AprendeC.png"
-            alt="Café de especialidad">
+                    </a>
 
-          <div class="cardContent">
+                    <a href="#vive" class="button button--ghost">
 
-            <h3>
-              Café de Especialidad
-            </h3>
+                        Ver experiencias
 
-            <p>
-              Desde el origen del grano hasta métodos de preparación.
-            </p>
+                    </a>
 
-            <ul class="cardList">
-
-              <li>Orígenes y variedades</li>
-              <li>Métodos de extracción</li>
-              <li>Cata y perfiles de sabor</li>
-              <li>Recetas para casa</li>
-
-            </ul>
-
-          </div>
-
-        </article>
-
-        <article class="aprendeCard">
-
-          <img
-            src="Assets/AprendeW.png"
-            alt="Whisky y licores">
-
-          <div class="cardContent">
-
-            <h3>
-              Whisky & Licores
-            </h3>
-
-            <p>
-              Explora scotch, bourbon y más.
-            </p>
-
-            <ul class="cardList">
-
-              <li>Tipos y regiones</li>
-              <li>Proceso de destilación</li>
-              <li>Maridaje con café</li>
-              <li>Degustación guiada</li>
-
-            </ul>
-
-          </div>
-
-        </article>
-
-      </div>
-
-    </section>
-
-    <!-- ================================= VIVE -->
-
-    <section id="vive" class="section">
-
-      <header class="sectionHeader">
-
-        <p class="sectionTag">
-          Comunidad
-        </p>
-
-        <h2>
-          Vive la experiencia
-        </h2>
-
-        <p>
-          Más que aprender, queremos que lo vivas.
-        </p>
-
-      </header>
-
-      <ul class="experienceGrid">
-
-        <li>
-
-          <a href="#" class="experienceCard">
-
-            <img
-              src="Assets/clubC.png"
-              alt="Club de café">
-
-            <div class="cardContent">
-
-              <h3>
-                Club de Café
-              </h3>
-
-              <p>
-                Sesiones mensuales para aprender como barista.
-              </p>
+                </div>
 
             </div>
 
-          </a>
+        </section>
 
-        </li>
+        <!-- ========================= APRENDE -->
 
-        <li>
+        <section id="aprende" class="section section--learn">
 
-          <a href="#" class="experienceCard">
+            <div class="section__header">
 
-            <img
-              src="Assets/clubW.png"
-              alt="Club de whisky">
+                <p class="section__eyebrow">
+                    Conocimiento
+                </p>
 
-            <div class="cardContent">
+                <h2 class="section__title">
+                    Aprende sin complicaciones
+                </h2>
 
-              <h3>
-                Club de Whisky
-              </h3>
-
-              <p>
-                Degustaciones guiadas con expertos.
-              </p>
-
-            </div>
-
-          </a>
-
-        </li>
-
-        <li>
-
-          <a href="#" class="experienceCard">
-
-            <img
-              src="Assets/eventosPrivados.png"
-              alt="Eventos privados">
-
-            <div class="cardContent">
-
-              <h3>
-                Eventos Privados
-              </h3>
-
-              <p>
-                Experiencias personalizadas para grupos.
-              </p>
+                <p class="section__description">
+                    Contenido claro y visual para descubrir
+                    el mundo del café y el whisky.
+                </p>
 
             </div>
 
-          </a>
+            <div class="section__grid">
 
-        </li>
+                <article class="card">
 
-      </ul>
+                    <img src="Assets/AprendeC.png" alt="Café de especialidad" class="card__image">
 
-    </section>
+                    <div class="card__body">
 
-    <!-- ================================= COMPRA -->
+                        <p class="card__category">
+                            Café
+                        </p>
 
-    <section id="compra" class="section">
+                        <h3 class="card__title">
+                            Café de Especialidad
+                        </h3>
 
-      <header class="sectionHeader">
+                        <p class="card__text">
+                            Métodos de extracción, perfiles
+                            de sabor y recetas para casa.
+                        </p>
 
-        <p class="sectionTag">
-          Tienda
-        </p>
+                    </div>
 
-        <h2>
-          Compra
-        </h2>
+                </article>
 
-        <p>
-          Productos seleccionados para casa.
-        </p>
+                <article class="card">
 
-      </header>
+                    <img src="Assets/AprendeW.png" alt="Whisky premium" class="card__image">
 
-      <img
-        class="shopBanner"
-        src="Assets/Compra.png"
-        alt="Productos café y whisky">
+                    <div class="card__body">
 
-      <ul class="productGrid">
+                        <p class="card__category">
+                            Whisky
+                        </p>
 
-        <li>
+                        <h3 class="card__title">
+                            Whisky & Licores
+                        </h3>
 
-          <article class="productCard">
+                        <p class="card__text">
+                            Aprende regiones, procesos
+                            y degustaciones guiadas.
+                        </p>
 
-            <h3>
-              Café Colombia Especial
-            </h3>
+                    </div>
 
-            <p>
-              Café
-            </p>
+                </article>
 
-            <span>
-              $32.000
-            </span>
+            </div>
 
-          </article>
+        </section>
 
-        </li>
+        <!-- ========================= EXPERIENCIAS -->
 
-        <li>
+        <section id="vive" class="section section--experience">
 
-          <article class="productCard">
+            <div class="section__header">
 
-            <h3>
-              Whisky Single Malt 12 Años
-            </h3>
+                <p class="section__eyebrow">
+                    Comunidad
+                </p>
 
-            <p>
-              Whisky
-            </p>
+                <h2 class="section__title">
+                    Vive la experiencia
+                </h2>
 
-            <span>
-              $185.000
-            </span>
+            </div>
 
-          </article>
+            <div class="section__grid section__grid--three">
 
-        </li>
+                <article class="card card--interactive">
 
-        <li>
+                    <img src="Assets/CoffeeClub.avif" alt="Club de café" class="card__image">
 
-          <article class="productCard">
+                    <div class="card__body">
 
-            <h3>
-              Kit Barista en Casa
-            </h3>
+                        <h3 class="card__title">
+                            Club de Café
+                        </h3>
 
-            <p>
-              Accesorios
-            </p>
+                        <p class="card__text">
+                            Sesiones mensuales para aprender
+                            como barista.
+                        </p>
 
-            <span>
-              $89.000
-            </span>
+                    </div>
 
-          </article>
+                </article>
 
-        </li>
+                <article class="card card--interactive">
 
-        <li>
+                    <img src="Assets/WhiskeyClub.avif" alt="Club de whisky" class="card__image">
 
-          <article class="productCard">
+                    <div class="card__body">
 
-            <h3>
-              Blend Signature W&C
-            </h3>
+                        <h3 class="card__title">
+                            Club de Whisky
+                        </h3>
 
-            <p>
-              Café
-            </p>
+                        <p class="card__text">
+                            Degustaciones premium guiadas
+                            por expertos.
+                        </p>
 
-            <span>
-              $45.000
-            </span>
+                    </div>
 
-          </article>
+                </article>
 
-        </li>
+                <article class="card card--interactive">
 
-      </ul>
+                    <img src="Assets/EventPrivado.avif" alt="Eventos privados" class="card__image">
 
-      <a href="#" class="btnPrimary">
-        Ver toda la tienda
-      </a>
+                    <div class="card__body">
 
-    </section>
+                        <h3 class="card__title">
+                            Eventos Privados
+                        </h3>
 
-    <!-- ================================= RESERVA -->
+                        <p class="card__text">
+                            Experiencias exclusivas
+                            para grupos y marcas.
+                        </p>
 
-    <section id="reserva" class="section">
+                    </div>
 
-      <header class="sectionHeader">
+                </article>
 
-        <p class="sectionTag">
-          Reserva
-        </p>
+            </div>
 
-        <h2>
-          Reservas
-        </h2>
+        </section>
 
-        <p>
-          Reserva tu lugar en nuestras experiencias o programa un pedido.
-        </p>
+        <!-- ========================= RESERVA -->
 
-      </header>
+        <section id="reserva" class="section section--reservation">
 
-      <form class="reservationForm">
+            <div class="section__header">
 
-        <label>
-          Nombre
-          <input type="text" name="nombre">
-        </label>
+                <p class="section__eyebrow">
+                    Reserva
+                </p>
 
-        <label>
-          Email
-          <input type="email" name="email">
-        </label>
+                <h2 class="section__title">
+                    Reserva tu experiencia
+                </h2>
 
-        <label>
-          Experiencia
+            </div>
+            
 
-          <select name="experiencia">
+            <form class="form">
 
-            <option value="">
-              Selecciona una experiencia
-            </option>
+                <div class="form__group">
 
-            <option>
-              Club Café - Degustaciones
-            </option>
+                    <label for="nombre" class="form__label">
 
-            <option>
-              Club Café - Métodos
-            </option>
+                        Nombre
 
-            <option>
-              Club Whisky - Degustaciones
-            </option>
+                    </label>
 
-            <option>
-              Evento privado
-            </option>
+                    <input id="nombre" type="text" class="form__input">
 
-          </select>
+                </div>
 
-        </label>
+                <div class="form__group">
 
-        <label>
-          Número de personas
-          <input type="number" min="1">
-        </label>
+                    <label for="email" class="form__label">
 
-        <label>
-          Comentarios
-          <textarea rows="5"></textarea>
-        </label>
+                        Email
 
-        <button type="submit">
-          Confirmar reserva
-        </button>
+                    </label>
 
-      </form>
+                    <input id="email" type="email" class="form__input">
 
-    </section>
+                </div>
 
-  </main>
+                <div class="form__group">
 
-  <!-- ================================= FOOTER -->
+                    <label for="experiencia" class="form__label">
 
-  <footer class="footer">
+                        Experiencia
 
-    <h3>
-      Whisky & Coffee Neat
-    </h3>
+                    </label>
 
-    <p>
-      Aprende, vive la experiencia y compra.
-    </p>
+                    <select id="experiencia" class="form__input">
 
-    <nav aria-label="Navegación secundaria">
+                        <option>
+                            Club Café
+                        </option>
 
-      <ul class="footerNav">
+                        <option>
+                            Club Whisky
+                        </option>
 
-        <li><a href="#aprende">Aprende</a></li>
-        <li><a href="#vive">Vive</a></li>
-        <li><a href="#compra">Compra</a></li>
-        <li><a href="#reserva">Reserva</a></li>
+                        <option>
+                            Evento Privado
+                        </option>
 
-      </ul>
+                    </select>
 
-    </nav>
+                </div>
 
-    <address class="footerContact">
+                <button type="submit" class="button button--primary button--full">
 
-      <p>@whiskycoffeeneat</p>
-      <p>hola@whiskycoffeeneat.com</p>
-      <p>+57 300 123 4567</p>
+                    Confirmar reserva
 
-    </address>
+                </button>
 
-    <small>
-      © 2026 Whisky & Coffee Neat
-    </small>
+            </form>
 
-  </footer>
+        </section>
+
+    </main>
+
+    <!-- ========================= FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer__container">
+
+            <div class="footer__brand">
+
+                <h3 class="footer__title">
+                    Whisky & Coffee Neat
+                </h3>
+
+                <p class="footer__description">
+                    Aprende, vive la experiencia y compra.
+                </p>
+
+            </div>
+
+
+
+            <address class="footer__contact">
+
+                <p class="footer__text">
+                    @whiskycoffeeneat
+                </p>
+
+                <p class="footer__text">
+                    hola@whiskycoffeeneat.com
+                </p>
+
+                <p class="footer__text">
+                    +57 300 123 4567
+                </p>
+
+            </address>
+
+            <small class="footer__copyright">
+                © 2026 Whisky & Coffee Neat
+            </small>
+
+        </div>
+
+    </footer>
 
 </body>
 
